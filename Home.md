@@ -1,4 +1,4 @@
-Welcome to the accelio wiki!
+Welcome to the AccelIO wiki!
 
 * [[Getting Started]]  
 * [[Releases]]  
