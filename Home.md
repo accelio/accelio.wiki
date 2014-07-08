@@ -1,5 +1,5 @@
 Welcome to the AccelIO wiki!
 
-* [[Getting Started]]  
 * [[Releases]]  
+* [[Getting Started]]  
 * [[Examples]] 
